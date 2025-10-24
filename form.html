@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 4 — Отправка формы</title>
+</head>
+<body>
+    <h1>Форма для отправки данных на httpbin.org</h1>
+    <form action="http://httpbin.org/post" method="POST" enctype="multipart/form-data">
+        <label>Firstname: <input type="text" name="firstname"></label><br><br>
+        <label>Lastname: <input type="text" name="lastname"></label><br><br>
+        <label>Group: <input type="text" name="group"></label><br><br>
+        <label>Message: <textarea name="message"></textarea></label><br><br>
+        <label>File: <input type="file" name="myimg"></label><br><br>
+        <input type="submit" value="Отправить">
+    </form>
+</body>
+</html>
