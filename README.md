@@ -3,6 +3,8 @@
 Подключение: 
 telnet httpbin.org 80 
 
+---
+
 Запрос: <br>
 GET /ip HTTP/1.1<br>
 Host: httpbin.org<br>
@@ -28,6 +30,8 @@ Access-Control-Allow-Credentials: true<br>
 Сервер возвращает JSON с IP клиента (origin)
 
 HTTP работает по схеме: клиент → сервер → клиент; запрос содержит метод, путь, заголовки; сервер отвечает статусом, заголовками и телом.
+
+---
 
 Запрос:
 GET /get?foo=bar&1=2&2/0&error=True HTTP/1.1<br>
@@ -63,6 +67,8 @@ headers — заголовки запроса.
 origin и url — IP клиента и полный URL запроса.
 
 HTTP передаёт данные через строку запроса для GET. Сервер парсит параметры и возвращает их в JSON. Клиент получает подтверждение корректного запроса.
+
+---
 
 Запрос:
 POST /post HTTP/1.1<br>
@@ -106,6 +112,8 @@ Content-Length обязателен для указания размера те�
 
 Если Content-Length неверный — сервер вернёт 400 Bad Request.
 
+---
+
 Запрос:<br>
 GET /cookies/set?country=Ru HTTP/1.1<br>
 Host: httpbin.org<br>
@@ -129,6 +137,8 @@ Access-Control-Allow-Credentials: true<br>
 <h1>Redirecting...</h1><br>
 <p>You should be redirected automatically to target URL: <a href="/cookies">/cookies</a>.  If not click the link.<br>
 
+---
+
 Запрос:
 GET /cookies HTTP/1.1<br>
 Host: httpbin.org<br>
@@ -148,6 +158,8 @@ Access-Control-Allow-Credentials: true<br>
 {<br>
     "cookies": {}<br>
 }<br>
+
+---
 
 Запрос:<br>
 GET /redirect/4 HTTP/1.1<br>
@@ -177,6 +189,7 @@ Access-Control-Allow-Credentials: true<br>
 
 Тело содержит HTML с ссылкой для редиректа.
 
+---
 
 Практическое задание по курсу WEB-API номер 1 - задание 2
 
